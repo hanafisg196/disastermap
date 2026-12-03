@@ -1,0 +1,47 @@
+{
+ "items":[
+  {"id": 1, "type": "posko", "name": "Posko Lapangan Imam Bonjol", "lat": -0.936, "lng": 100.36, "cap": 300, "used": 120, "note": "Data contoh, silakan ganti dengan data resmi"},
+  {"id": 2, "type": "posko", "name": "Posko GOR H. Agus Salim", "lat": -0.9345, "lng": 100.3685, "cap": 500, "used": 410, "note": "Data contoh, silakan ganti dengan data resmi"},
+  {"id": 3, "type": "posko", "name": "Posko Kampus Limau Manis", "lat": -0.915, "lng": 100.458, "cap": 800, "used": 90, "note": "Dataran tinggi, aman dari tsunami. Data contoh, silakan ganti dengan data resmi"},
+  {"id": 4, "type": "posko", "name": "Posko Koto Tangah", "lat": -0.88, "lng": 100.36, "cap": 250, "used": 240, "note": "Data contoh, silakan ganti dengan data resmi"},
+  {"id": 5, "type": "posko", "name": "Posko Kuranji", "lat": -0.91, "lng": 100.38, "cap": 200, "used": 60, "note": "Data contoh, silakan ganti dengan data resmi"},
+  {"id": 6, "type": "posko", "name": "Posko Lubuk Begalung", "lat": -0.98, "lng": 100.38, "cap": 350, "used": 150, "note": "Data contoh, silakan ganti dengan data resmi"},
+  {"id": 7, "type": "posko", "name": "Posko Pauh", "lat": -0.95, "lng": 100.43, "cap": 300, "used": 30, "note": "Data contoh, silakan ganti dengan data resmi"},
+  {"id": 8, "type": "posko", "name": "Posko Bungus Teluk Kabung", "lat": -1.03, "lng": 100.39, "cap": 150, "used": 80, "note": "Data contoh, silakan ganti dengan data resmi"},
+  {"id": 9, "type": "rawan", "name": "Pesisir Pantai Padang", "lat": -0.949, "lng": 100.351, "kind": "Tsunami", "level": "high", "radius": 1500, "note": "Data contoh, silakan ganti dengan data resmi"},
+  {"id": 10, "type": "rawan", "name": "Bantaran Batang Arau", "lat": -0.964, "lng": 100.369, "kind": "Banjir", "level": "mid", "radius": 900, "note": "Data contoh, silakan ganti dengan data resmi"},
+  {"id": 11, "type": "rawan", "name": "Bantaran Batang Kuranji", "lat": -0.93, "lng": 100.39, "kind": "Banjir", "level": "high", "radius": 1100, "note": "Data contoh, silakan ganti dengan data resmi"},
+  {"id": 12, "type": "rawan", "name": "Perbukitan Bungus", "lat": -1.025, "lng": 100.385, "kind": "Longsor", "level": "high", "radius": 1300, "note": "Data contoh, silakan ganti dengan data resmi"},
+  {"id": 13, "type": "rawan", "name": "Pesisir Koto Tangah", "lat": -0.885, "lng": 100.34, "kind": "Abrasi", "level": "low", "radius": 1000, "note": "Data contoh, silakan ganti dengan data resmi"}
+ ],
+ "gempa":[
+  {"mag": 6.2, "depth": 24, "place": "Samudra Hindia, 120 km Barat Daya Padang", "lat": -1.7, "lng": 99.2, "time": "10 Nov 2026 22:40 WIB", "tsunami": true},
+  {"mag": 5.1, "depth": 10, "place": "Barat Daya Mentawai, Sumbar", "lat": -1.25, "lng": 99.6, "time": "11 Nov 2026 06:12 WIB", "tsunami": false},
+  {"mag": 4.3, "depth": 35, "place": "Pariaman, Sumbar", "lat": -0.55, "lng": 100.05, "time": "10 Nov 2026 03:05 WIB", "tsunami": false}
+ ],
+ "laporan":[
+  {"id": "L1", "lat": -0.964, "lng": 100.368, "jenis": "Banjir", "desc": "Air masuk rumah, tinggi sekitar 40 cm", "waktu": "11 Nov 07:30", "status": "menunggu"},
+  {"id": "L2", "lat": -1.02, "lng": 100.383, "jenis": "Longsor", "desc": "Tebing longsor menutup sebagian jalan", "waktu": "11 Nov 06:45", "status": "valid"},
+  {"id": "L3", "lat": -0.92, "lng": 100.37, "jenis": "Pohon tumbang", "desc": "Pohon menutup badan jalan", "waktu": "11 Nov 08:10", "status": "menunggu"},
+  {"id": "L4", "lat": -0.931, "lng": 100.389, "jenis": "Banjir", "desc": "Sungai meluap, warga mulai mengungsi", "waktu": "11 Nov 07:05", "status": "valid"}
+ ],
+ "rentan":[
+  {"nama": "Panti Jompo Pantai Padang", "kat": "Lansia", "jumlah": 42, "lat": -0.948, "lng": 100.353},
+  {"nama": "SLB Negeri Padang", "kat": "Disabilitas", "jumlah": 60, "lat": -0.933, "lng": 100.362},
+  {"nama": "Posyandu Ulak Karang", "kat": "Ibu hamil", "jumlah": 18, "lat": -0.925, "lng": 100.357},
+  {"nama": "Posyandu Air Tawar", "kat": "Balita", "jumlah": 55, "lat": -0.9, "lng": 100.365},
+  {"nama": "Lansia Teluk Kabung", "kat": "Lansia", "jumlah": 25, "lat": -1.023, "lng": 100.383},
+  {"nama": "Warga disabilitas Kuranji", "kat": "Disabilitas", "jumlah": 30, "lat": -0.931, "lng": 100.388},
+  {"nama": "Ibu hamil Batang Arau", "kat": "Ibu hamil", "jumlah": 20, "lat": -0.965, "lng": 100.37}
+ ],
+ "fasilitas":[
+  {"nama": "RSUP M. Djamil", "tipe": "RS", "lat": -0.94, "lng": 100.364},
+  {"nama": "RS Semen Padang", "tipe": "RS", "lat": -0.954, "lng": 100.401},
+  {"nama": "SMAN 1 Padang", "tipe": "Sekolah", "lat": -0.947, "lng": 100.359},
+  {"nama": "SDN Koto Tangah", "tipe": "Sekolah", "lat": -0.89, "lng": 100.355},
+  {"nama": "Masjid Raya Sumbar", "tipe": "Masjid", "lat": -0.9266, "lng": 100.357},
+  {"nama": "Masjid Raya Ganting", "tipe": "Masjid", "lat": -0.956, "lng": 100.364},
+  {"nama": "Titik Kumpul Bukit Gado-Gado", "tipe": "Titik kumpul", "lat": -0.965, "lng": 100.36},
+  {"nama": "Shelter Tsunami Air Manis", "tipe": "Titik kumpul", "lat": -0.983, "lng": 100.361}
+ ]
+}

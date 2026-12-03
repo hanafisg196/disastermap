@@ -1,7 +1,6 @@
 <?php
 
-use Illuminate\Support\Facades\Route;
+use Illuminate\Support\Facades\{Cache, File, Route};
 
-Route::get('/', function () {
-    return view('welcome');
-});
+Route::livewire('/', 'pages::home.home-page');
+
